@@ -12,9 +12,9 @@
   {
     "id": "song-2",
     "title": "Voice Over 1",
-    "act": "",
-    "scene": "",
-    "page": "",
+    "act": "1",
+    "scene": "2",
+    "page": "3",
     "location": "",
     "audioUrl": "https://pub-af87d57ced514cf79230b29cae3e56b4.r2.dev/SF%20Songs/SF%20Songs/VOICE%20OVER%201.mp3",
     "thumbUrl": "https://www.dropbox.com/scl/fi/um0as87mogffbjlomqloa/Slinky-the-Musical-Rehearsal-Jan-2017-441.JPG?rlkey=sy4y1eir47dm17o40mvc7yilb&st=10mjdeid&raw=1"
@@ -22,9 +22,9 @@
   {
     "id": "song-3",
     "title": "#2 Time in a Man's Life",
-    "act": "",
-    "scene": "",
-    "page": "",
+    "act": "1",
+    "scene": "2",
+    "page": "5",
     "location": "",
     "audioUrl": "https://pub-af87d57ced514cf79230b29cae3e56b4.r2.dev/SF%20Songs/SF%20Songs/%232%20TIME%20IN%20A%20MAN'S%20LIFE.mp3",
     "thumbUrl": "https://www.dropbox.com/scl/fi/um0as87mogffbjlomqloa/Slinky-the-Musical-Rehearsal-Jan-2017-441.JPG?rlkey=sy4y1eir47dm17o40mvc7yilb&st=10mjdeid&raw=1"
