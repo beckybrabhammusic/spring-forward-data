@@ -2,7 +2,7 @@
   {
     "id": "song-1",
     "title": "#1 Opening Production Number & Overture Opening Number",
-    "act": "1",
+    "act": "I",
     "scene": "1",
     "page": "1",
     "location": "Street",
@@ -12,7 +12,7 @@
   {
     "id": "song-2",
     "title": "Voice Over 1",
-    "act": "1",
+    "act": "I",
     "scene": "2",
     "page": "3",
     "location": "James' Living Room",
@@ -22,7 +22,7 @@
   {
     "id": "song-3",
     "title": "#2 Time in a Man's Life",
-    "act": "1",
+    "act": "I",
     "scene": "2",
     "page": "5",
     "location": "",
@@ -32,7 +32,7 @@
   {
     "id": "song-4",
     "title": "#3 What Will Become of the Children",
-    "act": "1",
+    "act": "I",
     "scene": "2",
     "page": "6",
     "location": "",
@@ -42,7 +42,7 @@
   {
     "id": "song-5",
     "title": "#4 Something New & #5 It's Time to Begin Something New",
-    "act": "1",
+    "act": "I",
     "scene": "2",
     "page": "7",
     "location": "",
@@ -52,7 +52,7 @@
   {
     "id": "song-6",
     "title": "Voice Over 2",
-    "act": "1",
+    "act": "I",
     "scene": "3",
     "page": "8",
     "location": "James' Living Room",
@@ -62,7 +62,7 @@
   {
     "id": "song-7",
     "title": "#6 Happy Heart",
-    "act": "1",
+    "act": "I",
     "scene": "3",
     "page": "9",
     "location": "",
@@ -72,7 +72,7 @@
   {
     "id": "song-8",
     "title": "Voice Over 3",
-    "act": "1",
+    "act": "I",
     "scene": "4",
     "page": "14",
     "location": "",
@@ -82,7 +82,7 @@
   {
     "id": "song-9",
     "title": "#7 Abernathy Song",
-    "act": "1",
+    "act": "I",
     "scene": "4",
     "page": "16",
     "location": "",
@@ -92,7 +92,7 @@
   {
     "id": "song-10",
     "title": "Voice Over 4",
-    "act": "1",
+    "act": "I",
     "scene": "4",
     "page": "21",
     "location": "",
@@ -102,7 +102,7 @@
   {
     "id": "song-11",
     "title": "#8 Ton of Springs",
-    "act": "1",
+    "act": "I",
     "scene": "5",
     "page": "22",
     "location": "",
@@ -112,7 +112,7 @@
   {
     "id": "song-12",
     "title": "#9 Alternating Forces & #10 Shag It",
-    "act": "1",
+    "act": "I",
     "scene": "5",
     "page": "24",
     "location": "",
@@ -122,7 +122,7 @@
   {
     "id": "song-13",
     "title": "#11 What Brings You Happiness",
-    "act": "1",
+    "act": "I",
     "scene": "5",
     "page": "27",
     "location": "",
@@ -132,7 +132,7 @@
   {
     "id": "song-14",
     "title": "#12 Ahmmm, Ahhmm Song & #13 Jump for Joy",
-    "act": "1",
+    "act": "I",
     "scene": "5",
     "page": "30",
     "location": "",
@@ -142,7 +142,7 @@
   {
     "id": "song-15",
     "title": "Voice Over 5",
-    "act": "1",
+    "act": "I",
     "scene": "6",
     "page": "32",
     "location": "",
@@ -152,7 +152,7 @@
   {
     "id": "song-16",
     "title": "#14 I've Got Your Number",
-    "act": "1",
+    "act": "I",
     "scene": "6",
     "page": "32",
     "location": "",
@@ -162,7 +162,7 @@
   {
     "id": "song-17",
     "title": "Voice Over 6",
-    "act": "1",
+    "act": "I",
     "scene": "7",
     "page": "35",
     "location": "",
@@ -172,7 +172,7 @@
   {
     "id": "song-18",
     "title": "#15 Out of Your Mind",
-    "act": "1",
+    "act": "I",
     "scene": "7",
     "page": "39",
     "location": "",
@@ -182,7 +182,7 @@
   {
     "id": "song-19",
     "title": "#16 Waiting for the Right Moment",
-    "act": "1",
+    "act": "I",
     "scene": "7",
     "page": "40",
     "location": "",
@@ -192,7 +192,7 @@
   {
     "id": "song-20",
     "title": "#17 The Thing About Angels",
-    "act": "1",
+    "act": "I",
     "scene": "7",
     "page": "41",
     "location": "",
@@ -202,7 +202,7 @@
    {
     "id": "song-21",
     "title": "Voice Over 7",
-    "act": "2",
+    "act": "II",
     "scene": "1",
     "page": "43",
     "location": "",
@@ -212,7 +212,7 @@
   {
     "id": "song-22",
     "title": "#18 A Complicated Man",
-    "act": "2",
+    "act": "II",
     "scene": "1",
     "page": "45",
     "location": "",
@@ -222,7 +222,7 @@
   {
     "id": "song-23",
     "title": "Voice Over 8",
-    "act": "2",
+    "act": "II",
     "scene": "2",
     "page": "49",
     "location": "",
@@ -232,7 +232,7 @@
   {
     "id": "song-24",
     "title": "#19 Who the Hell Do You Think You Are",
-    "act": "2",
+    "act": "II",
     "scene": "2",
     "page": "52",
     "location": "",
@@ -242,7 +242,7 @@
   {
     "id": "song-25",
     "title": "Voice Over 9",
-    "act": "2",
+    "act": "II",
     "scene": "3",
     "page": "56",
     "location": "",
@@ -252,7 +252,7 @@
   {
     "id": "song-26",
     "title": "#20 Lucky Son of a Gun",
-    "act": "2",
+    "act": "II",
     "scene": "3",
     "page": "53",
     "location": "",
@@ -262,7 +262,7 @@
   {
     "id": "song-27",
     "title": "#21 I Can Hardly Believe It",
-    "act": "2",
+    "act": "II",
     "scene": "3",
     "page": "64",
     "location": "",
@@ -272,7 +272,7 @@
   {
     "id": "song-28",
     "title": "#22 Can You Imagine",
-    "act": "2",
+    "act": "II",
     "scene": "4",
     "page": "68",
     "location": "",
@@ -282,7 +282,7 @@
   {
     "id": "song-29",
     "title": "Voice Over 10",
-    "act": "2",
+    "act": "II",
     "scene": "5",
     "page": "72",
     "location": "",
@@ -292,7 +292,7 @@
   {
     "id": "song-30",
     "title": "#23 Co-Op Advertising",
-    "act": "2",
+    "act": "II",
     "scene": "5",
     "page": "73",
     "location": "",
@@ -302,7 +302,7 @@
   {
     "id": "song-31",
     "title": "Voice Over 11",
-    "act": "2",
+    "act": "II",
     "scene": "6",
     "page": "76",
     "location": "",
@@ -312,7 +312,7 @@
   {
     "id": "song-32",
     "title": "#24 I'm Not Alone in the Spotlight",
-    "act": "2",
+    "act": "II",
     "scene": "6",
     "page": "77",
     "location": "",
@@ -322,7 +322,7 @@
   {
     "id": "song-33",
     "title": "#25 Sing My Love Song & #26 We've Got Family Song",
-    "act": "2",
+    "act": "II",
     "scene": "6",
     "page": "77",
     "location": "",
@@ -332,7 +332,7 @@
   {
     "id": "song-34",
     "title": "#27 The Lady Is a Champ & #28 Slinky Walks the USA",
-    "act": "2",
+    "act": "II",
     "scene": "6",
     "page": "80",
     "location": "",
@@ -342,7 +342,7 @@
   {
     "id": "song-35",
     "title": "#29 That's a Winner & #30 Slinky Walks the USA Refrain",
-    "act": "2",
+    "act": "II",
     "scene": "6",
     "page": "82",
     "location": "",
@@ -352,7 +352,7 @@
   {
     "id": "song-36",
     "title": "#31 Happy Heart Refrain & #32 The Lady's a Champ Refrain",
-    "act": "2",
+    "act": "II",
     "scene": "6",
     "page": "84",
     "location": "",
@@ -362,7 +362,7 @@
   {
     "id": "song-37",
     "title": "#33 Finale Music",
-    "act": "2",
+    "act": "II",
     "scene": "6",
     "page": "85",
     "location": "",
